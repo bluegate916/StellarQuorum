@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 with open("governance/src/test.rs", "r", encoding="utf-8") as f:
     content = f.read()
 
